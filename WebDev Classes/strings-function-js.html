@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String functions</title>
+</head>
+<body>
+    
+    <script>
+        var str='this is a string';
+        console.log(str)
+        // first occurance of sub string
+        var position=str.indexOf('is');
+        position=str.lastIndexOf('is')
+        console.log(position)
+
+        var substr=str.slice(1,6);
+        console.log(substr)
+
+
+        //replace a string with a sub string
+        var replace=str.replace('string', 'vaibhav');
+        console.log(replace);
+
+        //upper&lower case
+        console.log(str.toUpperCase());
+        console.log(str.toLowerCase());
+
+        var newstr=str.concat('new')
+        console.log(newstr)
+
+        //trim -- delete the extra white spaces from starting and end
+        var strtrim= "    this is     neww      string     ";
+        console.log(strtrim);
+        console.log(strtrim.trim())
+
+        //character extract from string
+        var char3=str.charAt(3);
+        console.log(char3)
+
+        var char3=str.charCodeAt(3)
+        console.log(char3)
+
+        </script>
+</body>
+</html>

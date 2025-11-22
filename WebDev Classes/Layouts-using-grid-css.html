@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>layout using grid and template area</title>
+    <style>
+        .container{
+            display: grid;
+            grid-gap: 1rem;
+            grid-template-areas: 
+            'navbar navbar navbar'
+            'section section aside'
+            'footer footer footer';
+        }
+        .item{
+            border: 1px solid black;
+            background-color: rgb(123, 187, 187);
+            padding: 10px;
+        }
+        #navbar{
+            grid-area: navbar;
+        }
+        #section{
+            grid-area: section;
+        }
+        #aside{
+            grid-area: aside;
+        }
+        footer{
+            grid-area: footer;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div id="navbar" class="item">Home   about us  contact us</div>
+        <div id="section" class="item">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Aliquid consectetur modi provident fuga sit, repellat expedita quisquam voluptates omnis at labore voluptatibus eum! Vitae ducimus numquam alias nostrum. Vel exercitationem saepe, dolor accusamus, laboriosam cupiditate illum ex optio, neque hic molestiae dignissimos debitis tenetur beatae inventore? Quis explicabo provident minus ad nostrum harum odio ducimus reprehenderit. Provident ducimus architecto amet nam dolore consequuntur veritatis eligendi porro unde ipsum sequi qui molestias eos nesciunt, cumque facilis ut? Dignissimos nobis quo minima excepturi necessitatibus, nostrum laudantium eos mollitia eveniet assumenda distinctio tempora consectetur natus blanditiis quae dolores pariatur culpa obcaecati labore corporis sunt a impedit, iusto quas. At labore similique cupiditate fugiat voluptatem earum magni explicabo ratione ipsum id officia exercitationem laborum aperiam aspernatur, adipisci et expedita repellat voluptate totam aliquid, eius esse cum. Placeat, cupiditate quis nesciunt voluptatum, ut debitis est omnis, nemo voluptatem impedit autem quia modi harum? Minus, earum ab. Quaerat minima voluptatem, debitis odio assumenda est molestias iusto atque accusantium, sit odit cupiditate aperiam eos vitae placeat dolores blanditiis harum! Adipisci consequatur quis non odio perferendis doloribus, suscipit dolores accusantium. Blanditiis, dicta quisquam. Nesciunt laborum est debitis quisquam natus aperiam quam deserunt cupiditate iste laudantium veritatis vero fugit vel, autem enim accusantium obcaecati magni quaerat quasi expedita perspiciatis id dolore! Culpa non unde ducimus ullam, saepe perspiciatis qui consequuntur necessitatibus sequi et ratione impedit officia accusamus labore nostrum vel delectus enim quos nisi facere ex molestias iusto aperiam minus! Consectetur vel placeat autem quia iste blanditiis inventore temporibus maxime nobis omnis accusantium laboriosam debitis ratione nemo, ut, ipsa magnam repudiandae quae repellendus aliquam quaerat ex? Impedit neque eius, placeat alias voluptas quam doloribus libero iusto distinctio. Quasi cum nesciunt, quas consectetur vitae velit molestias sapiente tempore in, doloremque soluta? Nihil, nam quisquam aliquid itaque, facilis id ullam excepturi cumque tempora dicta suscipit facere aspernatur harum vel earum velit natus esse magnam odio error porro fuga tenetur fugit aut! Nostrum nobis reiciendis omnis fugiat quasi, ipsam, beatae asperiores nisi nesciunt blanditiis explicabo quaerat quos temporibus ipsa. Reiciendis pariatur non quam possimus ea iusto necessitatibus ut aliquid facere voluptatibus a quod cupiditate ipsum, quidem esse. Veritatis porro explicabo beatae mollitia, animi quasi, impedit culpa sequi natus ea sunt dolor officia. Quam ipsum voluptate praesentium impedit placeat quos maiores minima, deleniti quidem. Voluptatem, cumque optio molestias aspernatur quae architecto magni vero eligendi repudiandae eum, quibusdam aliquam! Saepe corporis nulla enim quasi.</div>
+        <div id="aside" class="item">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ratione, nesciunt laboriosam. Optio vitae ullam enim natus nam fuga cupiditate repudiandae eveniet consequatur, numquam quaerat autem minima quod, aliquid eius alias saepe. Sequi, necessitatibus mollitia qui dolorum magni quos odio voluptate ipsa tempora quam est corrupti porro deserunt facilis tempore at dolorem enim iste officia, hic natus non molestias. Asperiores aut aliquid eos nisi dolores nemo, velit perspiciatis consequatur modi minima, soluta voluptatum harum! Ipsam autem, facere quia quibusdam ipsa illum quasi quidem nobis repellat blanditiis. Accusamus, explicabo? In similique debitis voluptates blanditiis tempora atque libero! Similique iusto, expedita quibusdam quisquam in saepe ipsum! Laborum, voluptatibus? Provident qui, ducimus molestiae ab nam assumenda fuga cupiditate necessitatibus fugit eligendi, numquam facilis vel deleniti placeat. Repellendus accusamus impedit maiores ea! Voluptas suscipit dolor voluptatem, tempora recusandae rerum assumenda sapiente doloribus deleniti temporibus nostrum sed id vel eos accusamus possimus accusantium reiciendis consectetur distinctio! Non unde reiciendis deleniti ducimus aperiam, rerum dolorum eligendi quasi sed ex ipsa totam temporibus placeat vitae commodi recusandae quam quo suscipit maiores voluptate nihil velit accusantium. Eum aperiam, beatae quos tempore, alias vitae eaque tempora voluptas facere modi dolore, numquam placeat animi laboriosam quo asperiores pariatur! Numquam, veniam fugiat.</div>
+       <footer class="item">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Minus ut, accusantium optio eius ullam velit ab vitae consectetur perspiciatis aut!</footer>
+        <!-- <div class="item">item-1</div>
+        <div class="item">item-2</div>
+        <div class="item">item-3</div>
+        <div class="item">item-4</div>
+        <div class="item">item-5</div>
+        <div class="item">item-6</div>
+        <div class="item">item-7</div>
+        <div class="item">item-8</div>
+        <div class="item">item-9</div>
+        <div class="item">item-10</div>
+        <div class="item">item-11</div>
+        <div class="item">item-12</div>
+        <div class="item">item-13</div>
+        <div class="item">item-14</div>
+        <div class="item">item-15</div> -->
+    </div>
+</body>
+</html>

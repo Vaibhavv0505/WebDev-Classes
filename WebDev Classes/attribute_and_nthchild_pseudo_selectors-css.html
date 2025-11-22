@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>attribute and nth child pseudo selectors</title>
+    <style>
+        .container {
+            display: block;
+            width: 200px;
+            margin: auto;
+        }
+
+        input {
+            display: block;
+        }
+
+        /* pseudo selector to target particular attribute/item */
+        input[type='password'] {
+            border: 1px solid red;
+        }
+
+        a[target] {
+            font-size: 40px;
+            color: rgb(73, 73, 134);
+        }
+
+        a[target='_self'] {
+            color: rgb(172, 88, 88);
+        }
+
+        /* will apply only on 4th li */
+        li:nth-child(4) {
+            color: aqua;
+        }
+
+        li:nth-child(2n+0) {
+            color: rgb(103, 14, 186);
+        }
+
+        li:nth-child(even) {
+            background-color: rgb(5, 184, 124);
+        }
+
+        li:nth-child(odd) {
+            background-color: rgb(222, 155, 73);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1><a href="http://google.com" target="_blank">Go to Google</a></h1>
+        <h1><a href="http://facebook.com" target="_self">Go to Google</a></h1>
+        <form action="" class="form_control">
+            <input type="text" placeholder="Enter ur name">
+            <input type="Password" placeholder="enter ur password">
+            <input type="submit" value="submit">
+        </form>
+        <ul>
+            <li class="item" id="item1">item1</li>
+            <li class="item" id="item2">item2</li>
+            <li class="item" id="item3">item3</li>
+            <li class="item" id="item4">item4</li>
+            <li class="item" id="item5">item5</li>
+            <li class="item" id="item6">item6</li>
+        </ul>
+    </div>
+</body>
+
+</html>

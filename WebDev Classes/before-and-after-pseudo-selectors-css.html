@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Before and after psedo selectors</title>
+    <style>
+       body{
+        margin: 0px;
+        padding: 0px;
+        background-color: black;
+        color: white;
+       
+       }
+       header::before{
+        content: "";
+        background: url(DSC_0001.JPG)no-repeat center center/cover ;
+        height: 100%;
+        width: 100%;
+        position: absolute;
+        top: 0;
+        left: 0;
+        opacity:0.2;
+
+
+       }
+       .navigation{
+        display: flex;
+        font-size: 20px;
+       }
+       li{
+        list-style: none;
+        padding: 20px 15px;
+       }
+       section{
+        padding: 5px;
+        margin: 10px 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;/*center the content horzontally*/
+        /* height: 400px; */
+        /* justify-content: center;center the content vertically */
+       }
+       /* section::before{
+        content:"this is content before";
+
+       } */
+    </style>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <ul class="navigation">
+                <li class="class">Home</li>
+                <li class="class">About</li>
+                <li class="class">Services</li>
+                <li class="class">Contact Us</li>
+            </ul>
+        </nav>
+    </header>
+    <section>
+        <h3>Welcome to my world</h3>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ab, itaque dolorem! Impedit odit adipisci praesentium, nobis blanditiis maiores laborum consequuntur sunt neque, similique earum dolores sit quia repellat saepe a! Accusamus eius recusandae impedit ea.</p>
+    </section>
+    <hr>
+</body>
+</html>

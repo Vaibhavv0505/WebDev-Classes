@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>flexbox</title>
+    <style>
+        /* container properties of a flexbox */
+        .container{
+            height: 400px;
+            width: 100%;
+            border: 2px solid black;
+            display: flex;
+             /*properties for flex container  */
+            /*default is row*/
+            /* flex-direction: row; */
+            /* flex-direction: column;
+            flex-direction: row-reverse;
+            flex-direction: column-reverse; */
+
+            /* flex-wrap: wrap; */
+            /* flex-wrap: wrap-reverse; */
+            flex-flow: row wrap; /* direction and wrap can be done together*/
+
+            /* to align the elements in center */
+            justify-content: center;
+            /* To get equal space btwn the elements excluding corners */
+            justify-content: space-between;
+             /* To get equal space btwn the elements including corners */
+             justify-content: space-evenly;
+             /* each element will get its individual space including corners */
+             justify-content: space-around;
+             
+             /* will align the item in center vertically */
+             align-items: center;
+             /* neeche */
+             align-items: flex-end;
+             /* uppar */
+             align-items: flex-start;
+
+             align-items: stretch;
+
+        }
+
+        
+        .item{
+            background-color: rgb(80, 224, 224);
+            margin: 5px;
+            padding: 5px;
+            border: 1px solid red;
+            width: 100px;
+            height: 100px;
+        }
+
+        /* item or element properties of flexbox */
+        /* the element whose order is larger wil lies at the end of the container */
+        /* larger the flex grow or flex shrink the element wil grow or shrink respectively */
+        #item1{
+            /* order: 2; */
+            flex-grow: 2;
+
+        }
+
+        #item2{
+            order: 5;
+            flex-grow: 2;
+        }
+        /* when flex  direction is set to row then flex basis will control width */
+         /* when flex  direction is set to column then flex basis will control height */
+        #item3{
+            /* order: 3;
+            flex-shrink: 2; */
+            flex-basis: 150px; ;
+        }
+        #item4{
+            /* all 3 grow shrink and basis can be done together */
+            flex: 2 3 4px;
+        }
+        #item5{
+            align-self: center;
+            align-self: flex-start;
+            align-self: flex-end;
+        }
+
+    </style>
+</head>
+<body>
+    <h2>This is flebox demo</h2>
+    <div class="container">
+        <div class="item" id="item1">First block</div>
+        <div class="item" id="item2">second block</div>
+        <div class="item" id="item3">third block</div>
+        <div class="item" id="item4">forth block</div>
+        <div class="item" id="item5">fifth block</div>
+        <div class="item" id="item6">sixth block</div>
+
+    </div>
+</body>
+</html>

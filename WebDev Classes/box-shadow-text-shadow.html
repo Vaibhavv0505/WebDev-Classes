@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box/text Shadow</title>
+    <Style>
+        .container {
+            display: flex;
+        }
+        .card{
+            margin: 12px 15px;
+            padding: 12px 15px;
+            background-color: rgb(101, 149, 149);
+            border: 1px solid black;
+            /* shadow syntax */
+            box-shadow: 5px 7px 11px rgb(101, 149, 149);/* (x axis, y axis, blur ratio)*/
+            /* box-shadow: -5px -7px 15px 4px rgb(101, 149, 149);(x axis, y axis, blur ratio, spread ratio) */
+        }
+        .card h2{
+            text-shadow: -5px -6px 10px black;
+        }
+    </Style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="card" id="card1">Card1
+<h2>this is tutorial</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus sunt quas animi in quidem! Alias
+                fugiat debitis cumque cum minima!</p>
+        </div>
+        <div class="card" id="card2">Card2
+<h2>this is tutorial</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus sunt quas animi in quidem! Alias
+                fugiat debitis cumque cum minima!</p>
+        </div>
+        <div class="card" id="card3">Card3
+            <h2>this is tutorial</h2>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Doloribus sunt quas animi in quidem! Alias
+                fugiat debitis cumque cum minima!</p>
+        </div>
+    </div>
+</body>
+
+</html>

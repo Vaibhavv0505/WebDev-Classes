@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settimeout and cleartimeout</title>
+</head>
+<body>
+    <div class="container">
+        this is java
+    </div>
+    <script>
+        // when we want a function to run after a delay or after an interval
+        // setTimeout-- allow us to run a function at once
+        // clearTimeout--alow us to run a function repetidly after an interval
+
+        function greet(name, byetext){
+            console.log("hello world" + name + byetext);
+        }
+       timeouut= setTimeout(greet, 5000, "vbhv", "goodbye");// write only the name of function cant call
+       console.log(timeouut) 
+
+       clearTimeout(timeouut)
+    </script>
+</body>
+</html>

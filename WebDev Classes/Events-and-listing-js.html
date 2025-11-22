@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Events and listing</title>
+    <style>
+        #btn{
+            padding: 15px;
+            background-color: black;
+            color: aliceblue;
+            border: 1px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <!-- Browser Events
+    click
+    contextmenu
+    mouseover/mouseout
+    mousedown/mouseup 
+    submit
+    focus -->
+
+    <div class="container">
+        <h1>this is my heading</h1>
+        <p id="para">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Alias consequatur, voluptatibus ipsum delectus architecto praesentium accusantium eaque maxime obcaecati, numquam deserunt. Corporis dolorum, quia itaque architecto, asperiores facilis, ducimus beatae quod adipisci cupiditate sit incidunt. Iusto dignissimos eveniet modi facere provident illo optio natus itaque adipisci! Est eaque odio rem, pariatur facilis provident esse qui quisquam rerum hic deserunt non?</p>
+    </div>
+    <button id="btn" onclick="togglehide()">show/hide</button>
+    <script>
+        function togglehide(){
+            let btn=document.getElementById('btn')
+            let para=document.getElementById('para')
+            if(para.style.display!='none'){
+                para.style.display='none'
+            }
+            else{
+                para.style.display='block'
+            }
+        }
+    </script>
+</body>
+</html>

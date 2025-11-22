@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>loops</title>
+</head>
+
+<body>
+    <div>
+        this is for loops
+    </div>
+    <script>
+        console.log("loops")
+        let i = 0;
+
+        // for loop
+        let frnd = ['ab', 'cd', 'ef', 'gh', 'ij']
+        // for (let index = 0; index < frnd.length; index++) {
+        //     console.log("hello"+ frnd[index])
+        // }
+
+        // for Each
+        // frnd.forEach(function f(element){
+        //     console.log("hello "+ element)
+        // })
+        // frnd.forEach(function f(element) {
+        // console.log("hello "+ element)});
+
+        // forOf
+        // for(element of frnd){
+        //     console.log("hello " + element)
+        // }
+
+        // for in---use to iterate an object
+        let employee = {
+            name: "vaibhav",
+            salary: 1000,
+            channel: "dfgh"
+        }
+        for (i in employee) {
+            console.log(`the ${i} of the employee is ${employee[i]}`);
+        }
+
+
+    </script>
+</body>
+
+</html>

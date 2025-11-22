@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creating transition</title>
+    <style>
+        #box{
+            display: flex;
+            width: 100px;
+            height: 100px;
+            background-color: blue;
+            justify-content: center;
+            align-items: center;
+            transition-property: background-color;
+            transition-duration: 5s;
+        }
+        #box:hover{
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    <h3>thisis css transition demo</h3>
+    <div class="container">
+        <div id="box">
+            This is my box
+        </div>
+    </div>
+</body>
+</html>

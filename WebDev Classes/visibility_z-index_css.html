@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visibility and z-index</title>
+    <style>
+        .box{
+            width: 100px;
+            height: 100px;
+            border: 2px solid black;
+            margin: 4px;
+        }
+        #box1{background-color: aqua;}
+        
+        /* visibility hidden is to hide the element but shows its emty space */
+        /* display none will remove the element as well as its space too */
+        #box2{
+            background-color: rgb(60, 148, 97);
+            /* display: none; */
+            /* visibility: hidden;  */
+        }
+        /* z index only works when the position is relative, absolutr, sticky, fixed */
+        #box3{background-color: rgb(54, 46, 123);
+            position: relative;
+            top: 65px;
+            z-index: 35;
+        }
+        /* element whose z index is larger will occur upper */
+        #box4{background-color: rgb(111, 43, 113);
+            position: relative;
+            top: 20px;
+            z-index: 37;
+        }
+    </style>
+    </style>
+</head>
+<body>
+    <div class="box" id="box1"></div>
+    <div class="box" id="box2"></div>
+    <div class="box" id="box3"></div>
+    <div class="box" id="box4"></div>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>More onselectors</title>
+    <style>
+        h1{
+            background-color: red;
+            color: black;
+            text-align: center;
+        }
+         
+        /* div > p{} -- p's direct parent is div*/
+        /*  div + p{} -- p is the next sibiling of div */
+        /* div p{
+            background-color: black;
+            color: white;
+        } */
+        /* div > p{
+            background-color: black;
+            color: white;
+        } */
+        div + p{
+            background-color: black;
+            color: aliceblue;
+        }
+
+    </style>
+</head>
+<body>
+    <h1>More on selectors</h1>
+    <div class="container">
+        <div class="box">
+            <ul>
+                <li class="item"><p>this is list para</p></li>
+                <p>this is ul para</p>
+            </ul>
+            <p>this is another para</p>
+        </div>
+        <p>this is one more para</p>
+    </div>
+</body>
+</html>
